@@ -1,0 +1,15 @@
+{
+  "name": "MyLFBS · Prestations formateurs",
+  "short_name": "MyLFBS",
+  "description": "Pointeuse, kilomètres, agenda et congés des formateurs de la Ligue Francophone Belge de Sauvetage.",
+  "lang": "fr-BE",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E8F6FC",
+  "theme_color": "#00698C",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
